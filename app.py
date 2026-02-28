@@ -313,14 +313,17 @@ for k, v in defaults.items():
         st.session_state[k] = v
 
 # Load SMTP from Streamlit secrets if available (for deployment)
-if "smtp" in st.secrets:
-    st.session_state.smtp.update({
-        "server": st.secrets.smtp.get("server", "smtp.gmail.com"),
-        "port": st.secrets.smtp.get("port", 587),
-        "sender": st.secrets.smtp.get("sender", ""),
-        "password": st.secrets.smtp.get("password", ""),
-        "recipient": st.secrets.smtp.get("recipient", ""),
-    })
+try:
+    if "smtp" in st.secrets:
+        st.session_state.smtp.update({
+            "server": st.secrets.smtp.get("server", "smtp.gmail.com"),
+            "port": st.secrets.smtp.get("port", 587),
+            "sender": st.secrets.smtp.get("sender", ""),
+            "password": st.secrets.smtp.get("password", ""),
+            "recipient": st.secrets.smtp.get("recipient", ""),
+        })
+except Exception:
+    pass  # No secrets file, use sidebar input instead
 
 tick = st.session_state.sim_tick
 
