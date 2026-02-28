@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "id": "rule_1",
+      "metric_key": "gross_booking",
+      "name": "Gross Booking Alert",
+      "enabled": true,
+      "rule_type": "basic",
+      "frequency": "hourly",
+      "cooldown_hours": 1,
+      "active_start": 0,
+      "active_end": 23,
+      "condition": "above",
+      "threshold": 15050000.0,
+      "compare_to": "yesterday",
+      "compare_stat": "avg",
+      "compare_direction": "below",
+      "compare_margin": 10.0,
+      "severity": "warning",
+      "notify_email": "",
+      "escalation_email": "",
+      "action_notes": ""
+    },
+    {
+      "id": "rule_2",
+      "metric_key": "install",
+      "name": "Install Alert",
+      "enabled": true,
+      "rule_type": "advanced",
+      "frequency": "hourly",
+      "cooldown_hours": 1,
+      "active_start": 0,
+      "active_end": 23,
+      "condition": "above",
+      "threshold": 0.0,
+      "compare_to": "last_week",
+      "compare_stat": "avg",
+      "compare_direction": "below",
+      "compare_margin": 10,
+      "severity": "warning",
+      "notify_email": "",
+      "escalation_email": "",
+      "action_notes": ""
+    }
+  ],
+  "rule_counter": 2
+}

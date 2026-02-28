@@ -28,8 +28,6 @@ wheels/
 .streamlit/secrets.toml
 
 # Data files (large CSV files)
-data/*.csv
-data/alert_rules.json
 !data/README*.md
 
 # Jupyter

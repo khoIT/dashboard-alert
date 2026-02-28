@@ -1,0 +1,16 @@
+key,type,daily,comp
+gross_booking,cum,40100000.0,80330000.0
+install,cum,40100000.0,36430000.0
+nru,cum,23200.0,21100.0
+cvr_pct,rate,87.3,79.3
+dau,rate,10100.0,20200.0
+ingame_revenue,cum,29100000.0,58200000.0
+pu_key,cum,10100.0,9330.0
+rr1_pct,rate,33.3,37.0
+npu,cum,210100.0,190900.0
+billing_gb,cum,1200000000.0,2400000000.0
+aov,rate,23200.0,21100.0
+billing_pu,cum,6329.0,5750.0
+arppu,rate,23200.0,21100.0
+success_trans,cum,5473.0,4970.0
+frequency,rate,12.6,25.2
